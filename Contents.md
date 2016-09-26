@@ -1,1 +1,0 @@
-.[ssd 写放大](https://github.com/facebook/rocksdb/wiki)
